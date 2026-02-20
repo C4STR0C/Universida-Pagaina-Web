@@ -1,0 +1,53 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+  }
+  .nav {
+    background-color: rgba(223, 14, 14, 0.623); /* Un fondo blanco transparente */
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fondo-degradado {
+  background: linear-gradient(to right, #eeff00, #2600ff, #ff0000);
+  min-height: 100vh;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.tabla-personalizada {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white; /* Resalta sobre tu fondo degradado */
+  border-radius: 8px;
+  overflow: hidden; /* Para que los bordes redondeados funcionen */
+}
+
+.tabla-personalizada thead tr {
+  background-color: #009879;
+  color: #ffffff;
+  text-align: left;
+}
+
+.tabla-personalizada th,
+.tabla-personalizada td {
+  padding: 12px 15px;
+  border: 1px solid #ddd; /* Añade bordes finos si prefieres el estilo de rejilla */
+}
+
+.tabla-personalizada tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3;
+}
+
+.tabla-personalizada tbody tr:hover {
+  background-color: #e9e9e9;
+}
